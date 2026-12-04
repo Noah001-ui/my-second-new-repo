@@ -1,128 +1,149 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="utf-8">
-    <title>Propath - Contact Us</title>
-    <meta name="author" content="Student Name">
-    <meta name="description" content="Get in touch with Propath for questions, support, and inquiries.">
-    <meta name="keywords" content="soccer, contact, support, get in touch, propath">
-    <link rel="stylesheet" type="text/css" href="css/style.css">
-</head>
-<body>
-    <header>
-        <div class="logo">PROPATH</div>
-        <nav>
-            <a href="homepage.html">Home</a>
-            <a href="exercise.html">Exercise</a>
-            <a href="diet.html">Diet</a>
-            <a href="trials.html">Trials</a>
-            <a href="training.html">Training</a>
-            <a href="contact.html">Contact</a>
-        </nav>
-    </header>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="author" content="Noah Jeffrey Iyagbaye">
+		<meta name="description" content="Contact ProPath: send us a message about trials, training plans, diet or mindset and we will get back to you as soon as possible.">
+		<meta name="keywords" content="contact, football, trials, training, support">
+		<title>Contact | ProPath</title>
+		<link rel="icon" href="img/favicon.png" type="image/png">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abel&amp;family=Alfa+Slab+One&amp;family=Anton&amp;display=swap">
+		<link rel="stylesheet" type="text/css" href="css/style.css">
+	</head>
+	<body>
+		<header class="site-header">
+			<a class="logo" href="index.html" title="ProPath home">
+				<img src="img/logo.png" alt="ProPath logo" title="ProPath logo">
+			</a>
+			<nav>
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li><a href="exercise.html">Exercise</a></li>
+					<li><a href="diet.html">Diet</a></li>
+					<li><a href="trials.html">Trials</a></li>
+					<li><a href="training.html">Training</a></li>
+					<li><a href="contact.html">Contact</a></li>
+				</ul>
+			</nav>
+		</header>
 
-    <main>
-        <section class="hero-section">
-            <div class="hero-content">
-                <p class="subtitle">Contact</p>
-                <h1>GET IN TOUCH</h1>
-                <p>Have a question, need help or want to get in touch? Send us a message and we'll get back to you as soon as possible.</p>
-            </div>
-            <div class="hero-image">
-                <img src="img/Screenshot 2026-11-08 204221.png" alt="Soccer boots and ball at sunset on pitch" title="Contact Propath">
-            </div>
-        </section>
+		<main>
+			<header class="hero contact-hero">
+				<hgroup class="hero-text">
+					<p class="label">Contact</p>
+					<h1>Get in touch</h1>
+					<p>Have a question, need help or want to get in touch? Send us a message and we&rsquo;ll get back to you as soon as possible</p>
+				</hgroup>
+				<figure class="hero-photo">
+					<img src="img/contact-hero.jpg" alt="Football boots and a ball on the grass at sunset" title="Sunset on the training field">
+					<figcaption>Sunset on the training field</figcaption>
+				</figure>
+			</header>
 
-        <section class="quote-box" style="text-align: left; max-width: 1200px; padding: 40px;">
-            <h2 style="font-size: 24px; text-transform: uppercase; margin-top: 0; margin-bottom: 20px;">Send a Message</h2>
-            <form action="#" method="POST">
-                <div style="margin-bottom: 20px;">
-                    <label for="name" style="display: block; font-size: 12px; font-weight: bold; text-transform: uppercase; margin-bottom: 8px;">Name</label>
-                    <input type="text" id="name" name="name" placeholder="Your name" style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 4px; background: #fff; box-sizing: border-box;">
-                </div>
-                <div style="margin-bottom: 20px;">
-                    <label for="email" style="display: block; font-size: 12px; font-weight: bold; text-transform: uppercase; margin-bottom: 8px;">Email</label>
-                    <input type="email" id="email" name="email" placeholder="you@example.com" style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 4px; background: #fff; box-sizing: border-box;">
-                </div>
-                <div style="margin-bottom: 20px;">
-                    <label for="subject" style="display: block; font-size: 12px; font-weight: bold; text-transform: uppercase; margin-bottom: 8px;">Subject</label>
-                    <select id="subject" name="subject" style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 4px; background: #fff; box-sizing: border-box;">
-                        <option value="">select a subject</option>
-                        <option value="trials">Trials Inquiry</option>
-                        <option value="training">Training Plan</option>
-                        <option value="diet">Nutrition Advice</option>
-                        <option value="other">Other</option>
-                    </select>
-                </div>
-                <div style="margin-bottom: 20px;">
-                    <label for="message" style="display: block; font-size: 12px; font-weight: bold; text-transform: uppercase; margin-bottom: 8px;">Message</label>
-                    <textarea id="message" name="message" rows="5" placeholder="Type your message here..." style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 4px; background: #fff; box-sizing: border-box;"></textarea>
-                </div>
-                <button type="submit" class="btn">Send Message</button>
-            </form>
-        </section>
+			<section class="message">
+				<header class="message-head">
+					<h2>Send a message</h2>
+					<figure>
+						<img src="img/messenger.png" alt="Messenger icon" title="Send us a message">
+						<figcaption>Messenger icon</figcaption>
+					</figure>
+				</header>
+				<form action="#" method="post">
+					<fieldset>
+						<legend>Your message</legend>
+						<label for="name">Name</label>
+						<input type="text" id="name" name="name" placeholder="Your name" required>
 
-        <section class="secondary-content">
-            <div class="habits-container" style="align-items: center;">
-                <div class="habits-box">
-                    <h3>Contact Details</h3>
-                    <p style="font-weight: bold; text-transform: uppercase; font-size: 11px; margin-bottom: 5px;">Email</p>
-                    <p style="margin-top: 0; font-size: 11px;">Support@goingpro.com</p>
-                    
-                    <p style="font-weight: bold; text-transform: uppercase; font-size: 11px; margin-bottom: 5px;">Response Time</p>
-                    <p style="margin-top: 0; font-size: 11px;">MON - FRI: 9:00AM - 6:00 PM (CET)</p>
-                    
-                    <p style="font-weight: bold; text-transform: uppercase; font-size: 11px; margin-bottom: 5px;">Location</p>
-                    <p style="margin-top: 0; font-size: 11px;">Amsterdam, Netherlands</p>
-                </div>
-                <div class="hero-image">
-                    <img src="img/gear.png" alt="Training bags and gear on pitch" title="Training Gear" style="border-radius: 4px;">
-                </div>
-            </div>
-        </section>
+						<label for="email">Email</label>
+						<input type="email" id="email" name="email" placeholder="you@example.com" required>
 
-        <section class="pillars-section">
-            <h2>Frequently Asked Questions</h2>
-            <div style="display: flex; flex-direction: column; gap: 15px; margin-bottom: 40px;">
-                <div style="background: #e2f0e5; padding: 15px; border-radius: 4px;">
-                    <h4 style="margin: 0; font-size: 12px; text-transform: uppercase;">How can I join a trial?</h4>
-                </div>
-                <div style="background: #e2f0e5; padding: 15px; border-radius: 4px;">
-                    <h4 style="margin: 0; font-size: 12px; text-transform: uppercase;">Do you offer personal training plans?</h4>
-                </div>
-                <div style="background: #e2f0e5; padding: 15px; border-radius: 4px;">
-                    <h4 style="margin: 0; font-size: 12px; text-transform: uppercase;">Can I get advice on my diet and nutrition?</h4>
-                </div>
-                <div style="background: #e2f0e5; padding: 15px; border-radius: 4px;">
-                    <h4 style="margin: 0; font-size: 12px; text-transform: uppercase;">How do I improve my mindset?</h4>
-                </div>
-            </div>
-        </section>
-    </main>
+						<label for="subject">Subject</label>
+						<select id="subject" name="subject">
+							<option value="">select a subject</option>
+							<option value="trial">Joining a trial</option>
+							<option value="training">Training plans</option>
+							<option value="diet">Diet and nutrition</option>
+							<option value="mindset">Mindset</option>
+						</select>
 
-    <footer>
-        <div class="footer-col">
-            <p class="footer-logo">PROPATH</p>
-        </div>
-        <div class="footer-col">
-            <h4>Explore</h4>
-            <ul>
-                <li><a href="homepage.html">Home</a></li>
-                <li><a href="exercise.html">Discipline</a></li>
-                <li><a href="training.html">Weekly Checklist</a></li>
-                <li><a href="trials.html">Build your plan</a></li>
-            </ul>
-        </div>
-        <div class="footer-col">
-            <h4>Contact</h4>
-            <p>Propath@gmail.com</p>
-        </div>
-    </footer>
-    <div class="footer-bottom">
-        <p>&copy; 2026 PROPATH. All rights reserved.</p>
-    </div>
-    <aside class="cookie-banner" style="z-index: 9999;">
-        <p>We use cookies to improve your experience. <button type="button">Accept</button></p>
-    </aside>
-</body>
+						<label for="text">Message</label>
+						<textarea id="text" name="message" rows="4" placeholder="Type your message here..."></textarea>
+
+						<input type="submit" value="Send message">
+					</fieldset>
+				</form>
+			</section>
+
+			<section class="contact-details">
+				<h2 class="hidden-heading">Contact details</h2>
+				<article>
+					<h2>Contact details</h2>
+					<dl>
+						<dt>Email</dt>
+						<dd><a href="mailto:Support@goingpro.com">Support@goingpro.com</a></dd>
+						<dt>Response time</dt>
+						<dd>MON - FRI: 9:00AM - 6:00 PM (CET)</dd>
+						<dt>Location</dt>
+						<dd>Amsterdam, Netherlands</dd>
+					</dl>
+				</article>
+				<figure>
+					<img src="img/kit.jpg" alt="A football kit bag, ball and boots lying on the grass" title="Kit ready for training">
+					<figcaption>Kit ready for training</figcaption>
+				</figure>
+			</section>
+
+			<section class="faq">
+				<h2>Frequently asked questions</h2>
+				<details>
+					<summary>How can I join a trial?</summary>
+					<p>Check the Trials page for upcoming dates, then send us a message with your age, position and club.</p>
+				</details>
+				<details>
+					<summary>Do you offer personal training plans?</summary>
+					<p>Yes. Tell us your goals and your weekly availability and we will help you build a plan.</p>
+				</details>
+				<details>
+					<summary>Can I get advice on my diet and nutrition?</summary>
+					<p>Yes. See the Diet page, or send us a question about your own situation.</p>
+				</details>
+				<details>
+					<summary>How do I improve my mindset?</summary>
+					<p>Start with the Mental Strength page and its daily habits, then keep them up for a few weeks.</p>
+				</details>
+				<a class="button" href="index.html">Next</a>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<section class="footer-top">
+				<h2 class="hidden-heading">Site links</h2>
+				<a class="logo" href="index.html" title="ProPath home">
+					<img src="img/Group 659.png" alt="ProPath logo" title="ProPath logo">
+				</a>
+				<nav>
+					<h2>Explore</h2>
+					<ul>
+						<li><a href="index.html">Home</a></li>
+						<li><a href="index.html">Discipline</a></li>
+						<li><a href="training.html">Weekly checklist</a></li>
+						<li><a href="trials.html">Build your plan</a></li>
+					</ul>
+				</nav>
+				<section>
+					<h2>Contact</h2>
+					<p><a href="mailto:Propath@gmail.com">Propath@gmail.com</a></p>
+				</section>
+			</section>
+			<p class="copyright">&copy; 2026 | PROPATH | All rights reserved.</p>
+		</footer>
+
+		<aside class="cookies">
+			<p>We use cookies to improve your experience on ProPath.</p>
+			<a class="button" href="#">Accept</a>
+		</aside>
+	</body>
 </html>
