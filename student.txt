@@ -2,4 +2,4 @@ Student name: NOAH JEFFREY IYAGBAYE
 Student number: 765062
 Student class: ITIC
 GitHub Repository:
-GitHub Pages URL:
+GitHub Pages URL:https://noah001-ui.github.io/my-second-new-repo/
