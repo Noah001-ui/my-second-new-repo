@@ -1,9 +1,6 @@
 /* ProPath - shared stylesheet
    Shared by all pages. */
 
-/* Fonts: Inder and Irish Grover (Google Fonts) */
-@import url("https://fonts.googleapis.com/css2?family=Inder&family=Irish+Grover&display=swap");
-
 /* Base */
 * {
 	box-sizing: border-box;
