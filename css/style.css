@@ -821,15 +821,16 @@ main::after {
 
 /* Training page */
 .training-hero {
-	grid-template-columns: 1fr 38%;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 46%);
 }
 
 .training-hero .hero-photo {
-	margin-right: 4rem;
+	margin-right: 0;
 }
 
 .training-hero .hero-photo img {
-	aspect-ratio: 1 / 1.1;
+	aspect-ratio: auto;
+	object-fit: contain;
 }
 
 .training-hero .hero-text h1 {
