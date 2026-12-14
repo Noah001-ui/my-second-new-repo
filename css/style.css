@@ -1,4 +1,4 @@
-/* ProPath - shared stylesheet
+* /ProPath - shared stylesheet
    Shared by all pages. */
 
 /* Base */
@@ -360,6 +360,7 @@ main {
 .cta figure img {
 	height: 100%;
 	object-fit: cover;
+	object-position: center bottom;
 }
 
 .cta figure::after {
@@ -1203,8 +1204,21 @@ main::after {
 }
 
 .cta-food {
-	height: 22rem;
+	height: auto;
 	margin-top: 0;
+	padding: 0;
+}
+
+.cta-food figure {
+	position: relative;
+	height: auto;
+}
+
+.cta-food figure img {
+	height: auto;
+	aspect-ratio: 2.4 / 1;
+	object-fit: cover;
+	object-position: center;
 }
 
 /* Striped table (used on pages with a table) */
@@ -1423,10 +1437,6 @@ body h2.hidden-heading {
 
 	.diet-hero .hero-text h1 {
 		font-size: 3rem;
-	}
-
-	.cta-food {
-		height: 14rem;
 	}
 
 	.cookies {
